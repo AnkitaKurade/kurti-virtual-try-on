@@ -6,7 +6,7 @@
 
 This project is an extension of our mini-project, where we implemented virtual try-on features for lipstick, eyeliner, jewellery and T-shirts.
 
-In the major project, we extended the system to support **traditional Indian wear, particularly Kurtis**, by developing a custom dataset and integrating computer vision techniques for human parsing, cloth segmentation, pose estimation and garment alignment.
+In our major project, we extended the system to support **traditional Indian wear, particularly Kurtis**, by developing a custom dataset and exploring computer vision techniques for human parsing, cloth segmentation, pose estimation and garment alignment.
 
 The project aims to make virtual fashion experiences more inclusive by addressing the limited representation of Indian ethnic wear in existing virtual try-on datasets.
 
@@ -70,19 +70,19 @@ The Kurti virtual try-on system was developed through the following stages:
 
 ## 🎥 Project Demo – A'lorea Virtual Dressing Room
 
-Watch the complete walkthrough of our Virtual Dressing Room platform, A'lorea.
+Watch the complete walkthrough of our Virtual Dressing Room platform.
 
-The demonstration covers:
+The video demonstrates:
 
 1. **Website Tour:** Home, About, Contact, Help and User Profile pages.
 2. **User Authentication:** Login and Sign-up pages.
 3. **Kurti Collection:** Browsing and selecting Kurtis.
-4. **Try-On Instructions:** Steps to use the virtual try-on feature.
+4. **Try-On Instructions:** Understanding how to use the virtual try-on feature.
 5. **Virtual Kurti Try-On:** Uploading a person image, selecting a Kurti and demonstrating the final try-on output.
 
-### ▶️ Watch the Complete Project Demo
+### ▶️ Complete Project Walkthrough
 
-<!-- Upload your video to GitHub and paste the generated video URL below this heading. -->
+*The project demonstration video will be available here.*
 
 ## 🛠️ Technologies and Techniques
 
@@ -97,8 +97,6 @@ The demonstration covers:
 - LabelMe Annotation Tool
 - Thin Plate Spline (TPS) Transformation
 - Image Inpainting
-
-*The frontend technologies and setup instructions are documented according to the files included in this repository.*
 
 ## 📄 Research Publication
 
@@ -139,6 +137,24 @@ Our project work also involved research on virtual try-on methodologies and data
 
 ## 📌 Repository Scope
 
-This repository focuses on the frontend implementation, website structure, project documentation and visual outputs.
+This repository serves as a **project showcase and documentation space** for our Virtual Dressing Room – Kurti Try-On project.
 
-The model-training scripts, training datasets and trained model checkpoints are not included in this repository.
+It includes:
+- Project overview and methodology.
+- Technical concepts and techniques used.
+- Project walkthrough video.
+- Research publication reference.
+- Project team and guide details.
+
+**Note:** The source code, frontend implementation, model-training scripts, datasets and trained model checkpoints are not included in this repository.
+
+## 📬 Contact
+
+Thank you for taking the time to explore our project!
+
+If you have any questions, suggestions, or would like to know more about the project, please feel free to reach out.
+
+- **Ankita Kurade:**
+- **Joylin Nadar:**
+
+We would be happy to connect and discuss our work!
