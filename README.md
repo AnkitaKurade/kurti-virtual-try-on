@@ -82,7 +82,7 @@ The video demonstrates:
 
 ### ▶️ Complete Project Walkthrough
 
-*The project demonstration video will be available here.*
+(https://github.com/AnkitaKurade/kurti-virtual-try-on/blob/main/Virtual%20Try%20on.mp4)
 
 ## 🛠️ Technologies and Techniques
 
