@@ -81,7 +81,7 @@ The video demonstrates:
 5. **Virtual Kurti Try-On:** Uploading a person image, selecting a Kurti and demonstrating the final try-on output.
 
 ### ▶️ Complete Project Walkthrough
-
+kurti-virtual-try-on/Virtual Try on.mp4
 
 ## 🛠️ Technologies and Techniques
 
