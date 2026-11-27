@@ -80,8 +80,16 @@ The video demonstrates:
 4. **Try-On Instructions:** Understanding how to use the virtual try-on feature.
 5. **Virtual Kurti Try-On:** Uploading a person image, selecting a Kurti and demonstrating the final try-on output.
 
+
+## 🎥 Project Demo – A'lorea Virtual Dressing Room
+
+Watch the complete walkthrough of our Virtual Dressing Room platform, including the website pages, Kurti collection, instructions and final virtual Kurti try-on demonstration.
+
 ### ▶️ Complete Project Walkthrough
-kurti-virtual-try-on/Virtual Try on.mp4
+
+[![A'lorea Virtual Dressing Room – Kurti Try-On](https://img.youtube.com/vi/KJ9iN70NiZQ/hqdefault.jpg)](https://www.youtube.com/watch?v=KJ9iN70NiZQ)
+
+[Watch the complete project demonstration on YouTube](https://www.youtube.com/watch?v=KJ9iN70NiZQ)
 
 ## 🛠️ Technologies and Techniques
 
