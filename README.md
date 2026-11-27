@@ -161,7 +161,7 @@ Thank you for taking the time to explore our project!
 
 If you have any questions, suggestions, or would like to know more about the project, please feel free to reach out.
 
-- **Ankita Kurade:**
-- **Joylin Nadar:**
+- **Ankita Kurade**
+- **Joylin Nadar**
 
 We would be happy to connect and discuss our work!
